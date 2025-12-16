@@ -1,0 +1,6 @@
+id,metric,value,weight
+E1,Quality,80,0.5
+E1,Speed,70,0.5
+E2,Quality,90,0.6
+E2,Speed,85,0.4
+E3,Quality,75,1.0
